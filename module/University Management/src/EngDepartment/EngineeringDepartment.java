@@ -4,11 +4,13 @@ public class EngineeringDepartment {
     private String programName;
     private int programID;
     private int duration;
+    private String labName;
 
-    public EngineeringDepartment(String programName, int programID, int duration) {
+    public EngineeringDepartment(String programName, int programID, int duration, String labName) {
         this.programName = programName;
         this.programID = programID;
         this.duration = duration;
+        this.labName = labName;
     }
 
     public void displayEngineeringDetails() {
@@ -16,6 +18,7 @@ public class EngineeringDepartment {
         System.out.println("Program Name: " + programName);
         System.out.println("Program ID: " + programID);
         System.out.println("Duration: " + duration + " years");
+        System.out.println("Lab Name: "+" "+ labName);
     }
 }
 
