@@ -1,3 +1,3 @@
 module University.Management {
-    exports Department;
+    exports ITDepartment;
 }

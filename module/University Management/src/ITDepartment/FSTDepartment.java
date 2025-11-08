@@ -1,4 +1,4 @@
-package Department;
+package ITDepartment;
 
 public class FSTDepartment {
     private String courseName;
